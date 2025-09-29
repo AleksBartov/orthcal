@@ -10,12 +10,23 @@ export default function TabLayout() {
   return (
     <NativeTabs>
       <NativeTabs.Trigger name="index">
-        <Label>главная</Label>
-        <Icon sf={"house.fill"} />
+        <Label>ДЕНЬ</Label>
+        <Icon sf={"1.lane"} />
       </NativeTabs.Trigger>
       <NativeTabs.Trigger name="explore">
-        <Label>профиль</Label>
-        <Icon sf={"person"} />
+        <Label>НЕДЕЛЯ</Label>
+        <Icon sf={"7.lane"} />
+      </NativeTabs.Trigger>
+      <NativeTabs.Trigger name="month">
+        <Label>МЕСЯЦ</Label>
+        <Icon sf={"calendar"} />
+      </NativeTabs.Trigger>
+      <NativeTabs.Trigger name="year">
+        <Label>ГОД</Label>
+        <Icon sf={"globe"} />
+      </NativeTabs.Trigger>
+      <NativeTabs.Trigger name="search" role="search">
+        <Label>Search</Label>
       </NativeTabs.Trigger>
     </NativeTabs>
   );
